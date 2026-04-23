@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../ClientNumberIncrement/ClientNumberIncrement.vcxproj" />
+  <Project Path="../ServerNumberIncrement/ServerNumberIncrement.vcxproj" />
+  <Project Path="NumberIncrement.vcxproj" />
+</Solution>
